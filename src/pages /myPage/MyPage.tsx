@@ -67,8 +67,6 @@ export default function MyPage() {
 
   if (loading) return <div className="mt-20 text-center">불러오는 중...</div>;
 
-  const total = books.want.length + books.reading.length + books.done.length;
-
   return (
     <div className="flex flex-col max-w-4xl gap-10 mx-auto mt-10">
 
