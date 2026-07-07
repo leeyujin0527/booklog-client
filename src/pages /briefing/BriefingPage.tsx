@@ -82,7 +82,7 @@ export default function BriefingPage() {
           MONTHLY PICK
         </span>
         <h1 className="text-4xl font-bold text-gray-900">{briefing.title}</h1>
-        <p className="text-sm leading-relaxed text-gray-500">{briefing.background}</p>
+        <p className="text-sm leading-relaxed text-gray-500">{briefing.summary}</p>
 
         {/* 서재 담기 버튼 */}
         <div className="relative mt-2 w-fit">

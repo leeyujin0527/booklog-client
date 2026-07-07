@@ -17,11 +17,11 @@ export interface Book {
   
   export interface Briefing {
     title: string;
+    summary: string;
     background: string;
     author_info: string;
     keywords: string[];
   }
-  
   export interface User {
     id: string;
     email: string;
